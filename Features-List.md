@@ -14,5 +14,5 @@
 
 ## Reviews
 
-*Users are able to view other users reviews for a specific location.
-*Users are able to create their own reviews for locations.
+* Users are able to view other users reviews for a specific location.
+* Users are able to create their own reviews for locations.
