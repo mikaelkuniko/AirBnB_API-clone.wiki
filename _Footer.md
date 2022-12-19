@@ -1,2 +1,1 @@
-# Welcome to the AlphaBnB wiki!
-
+Thanks for visiting this wiki!
