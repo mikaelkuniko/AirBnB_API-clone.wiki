@@ -1,4 +1,4 @@
-# Welcome to the AirBnB_API-clone wiki!
+# Welcome to the AlphaBnB clone wiki!
 
 ## [API Documentation](https://github.com/mikaelkuniko/AirBnB_API-clone/wiki/API-Documentation)
 
