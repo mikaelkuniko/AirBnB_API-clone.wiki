@@ -12,4 +12,6 @@ Schema of the SQLite3 database used for AlphaBnB.
 
 Pseudocode used to visualize Redux Store Shape.
 
-[Feature List](https://github.com/mikaelkuniko/AirBnB_API-clone/wiki/Features-List)
+## [Feature List](https://github.com/mikaelkuniko/AirBnB_API-clone/wiki/Features-List)
+
+Details for application features.
