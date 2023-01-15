@@ -1,4 +1,4 @@
-#AlphaBnB Database Schema
+# AlphaBnB Database Schema
 
 ## Database Schema Design
 
